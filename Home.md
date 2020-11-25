@@ -4,9 +4,9 @@ This project made for "Projektmunka2" course at Széchenyi István University in
 This software help you to generate LaTex and HTML document easily from models files which are written in AMPL/GMPL 
 ## User Guide
 
-[How to use the application](User's_guide.md)
+[How to use the application](User's_guide)
 
 ## Developer Documentation
-[Development tools package](About_development_tools.md)
+[Development tools package](About_development_tools)
 
 
