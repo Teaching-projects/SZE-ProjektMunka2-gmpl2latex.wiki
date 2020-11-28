@@ -30,8 +30,11 @@ Then in the command prompt run the following command.
 It's generate you the result into **`example.tex`** LaTeX file which can compiled with LaTeX compiler.
 
 ### Flags
---createjson create json file which cantains a list of variables and equivalents which can be modified by user.
---readjson read the json file if it's exist
---outputtex create a LaTeX output
---outputhtml create HTML output.
+--createjson [**`vars.json`**] create json file which contains a list of variables and equivalents which can be modified by user
+
+--readjson [**`vars.json`**] read the json file if it's exist
+
+--outputtex [**`example.tex`**] create a LaTeX output
+
+--outputhtml [**`example.html`**] create HTML output
 
