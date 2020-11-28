@@ -1,12 +1,11 @@
-Welcome to the **SZE-ProjektMunka2-gmpl2latex** wiki!
-This project made for "Projektmunka2" course at Széchenyi István University in 2020/2021/1 semester.
+The program can read a GMPL language .mod file, then list the variables in a json file, in which the user can modify the value of the keys when needed. After that, by running the program with the correct flags, it generates a latex document from the .mod file with appropriate formatting and using the optionally modified variable names.
 
-This software help you to generate LaTex and HTML document easily from models files which are written in AMPL/GMPL 
+Please read the following sections for more information.
 ## User Guide
 
 [How to use the application](Users_guide)
 
 ## Developer Documentation
-[Development tools package](About_development_tools)
+[Development tools](About_development_tools)
 
 
