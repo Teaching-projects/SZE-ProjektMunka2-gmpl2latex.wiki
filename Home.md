@@ -3,9 +3,9 @@ The program can read a GMPL language .mod file, then list the variables in a jso
 Please read the following sections for more information.
 ## User Guide
 
-[How to use the application](Users_guide)
+[How to use the application](User's-Guide)
 
 ## Developer Documentation
-[Development tools](About_development_tools)
+[Development tools](About-development-tools)
 
 
