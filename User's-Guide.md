@@ -9,7 +9,7 @@ The repo contains a Dockerfile in the Docker folder. From that you can make a co
 OR
 
 ### Get the packges
-Alternatively, you can download the required packages on your own. To install them type these commands to the terminal
+Alternatively, you can download the required packages on your own. To install them type these commands into the terminal
 ~~~bash
 sudo apt-get update
 sudo apt-get upgrade
