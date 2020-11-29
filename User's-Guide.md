@@ -3,11 +3,17 @@
 ## Build source code
 Download the source code from [here](https://github.com/Teaching-projects/SZE-ProjektMunka2-gmpl2latex)
 
-Install flex and bison with type these commands to the terminal
+### Use Docker
+The repo contains a Dockerfile in the Docker folder. From that you can make a container, that has every package needed to build.  
+
+OR
+
+### Get the packges
+Alternatively, you can download the required packages on your own. To install them type these commands to the terminal
 ~~~bash
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install flex bison
+sudo apt-get install g++ make flex bison
 ~~~
 After that you should install RapidJSON according to [Rapidjson section](About_development_tools.md#rapidjson).
 
@@ -30,11 +36,13 @@ Then in the command prompt run the following command.
 It's generate you the result into **`example.tex`** LaTeX file which can compiled with LaTeX compiler.
 
 ### Flags
---createjson [**`vars.json`**] create json file which contains a list of variables and equivalents which can be modified by user
+--createjson [**`vars.json`**]: create json file which contains a list of variables and equivalents which can be modified by user
 
---readjson [**`vars.json`**] read the json file if it's exist
+--readjson [**`vars.json`**]: read the json file if it's exist
 
---outputtex [**`example.tex`**] create a LaTeX output
+--outputtex [**`example.tex`**]: create a LaTeX output
 
---outputhtml [**`example.html`**] create HTML output
+--outputhtml [**`example.html`**]: create HTML output
+
+--help: print information on how to use the program
 
