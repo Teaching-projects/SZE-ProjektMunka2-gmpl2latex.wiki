@@ -15,7 +15,7 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install g++ make flex bison
 ~~~
-After that you should install RapidJSON according to [Rapidjson section](About-development-tools.md#rapidjson).
+After that you should install RapidJSON according to [Rapidjson section](About-development-tools#rapidjson).
 
 ## Usage
 Open a terminal in that folder where you compiled the software.
